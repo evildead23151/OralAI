@@ -1,0 +1,9 @@
+streamlit
+torch
+transformers
+pillow
+opencv-python
+numpy
+matplotlib
+requests
+torchvision
